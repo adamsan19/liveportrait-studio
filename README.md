@@ -47,6 +47,7 @@ Notebook ini menjalankan **LivePortrait Studio** — antarmuka web (Gradio) deng
 
 ## 🧰 Troubleshooting
 
+- **Langkah 1 terasa lama/"stuck"** → normal 3–8 menit (mengunduh ±600 MB paket, termasuk `onnxruntime-gpu` ±280 MB). Notebook **v2** menampilkan progres instal. Jika Colab memakai **Python 3.13**, notebook otomatis menyiapkan environment Python 3.12 via `uv` (karena pin LivePortrait tidak punya wheel untuk Python 3.13).
 - `CUDA out of memory` → pakai video referensi lebih pendek, atau **Runtime → Restart session** lalu jalankan ulang dari Langkah 1.
 - `Wajah tidak terdeteksi` → ganti foto dengan wajah lebih besar & jelas, atau ulangi generate dengan prompt "close-up portrait".
 - Link `gradio.live` tidak muncul → tunggu 1–2 menit, atau Stop lalu Run ulang sel Langkah 4.
